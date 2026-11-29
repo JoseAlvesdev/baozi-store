@@ -223,7 +223,7 @@ Antes de executar o projeto, certifique-se de ter instalado:
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/JoseAlvesdev/baozi-store.git
 ```
 
 ### 2. Acessar a pasta do projeto
